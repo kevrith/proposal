@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949767746614",
+    "project_id": "swee-app-42745",
+    "storage_bucket": "swee-app-42745.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949767746614:android:e27aa53b628c99e7789497",
+        "android_client_info": {
+          "package_name": "com.swee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqd4dXXz3vXShI3xiGzDvUeH2uqMnCyWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
